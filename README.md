@@ -1,4 +1,4 @@
-# Hi, I'm Yash Golani 👋  
+# Hi, I'm Yash Golani  
 **Fourth-Year B.Tech Robotics and Automation Engineering Student**  
 **Symbiosis Institute of Technology, Pune**
 
@@ -6,9 +6,9 @@ I’m passionate about building smart systems that integrate AI, embedded system
 
 ---
 
-## 🔬 Current Projects
+##  Current Projects
 
-### 🦀 Quadruped Robot with Dual Pick-and-Place Arms  
+### Quadruped Robot with Dual Pick-and-Place Arms  
 A crab-inspired quadruped robot using 18 MG996R servos, Raspberry Pi, ESP32, dual robotic arms, LIDAR, IMU, and a Pi Camera.  
 **Features**:  
 - Obstacle avoidance and autonomous navigation using ROS2  
@@ -16,19 +16,19 @@ A crab-inspired quadruped robot using 18 MG996R servos, Raspberry Pi, ESP32, dua
 - Gesture and speech control interface  
 - Real-time camera feed and custom-built feedback UI
 
-### 🌾 Smart Precision Agriculture System with IoT & ML  
+### Smart Precision Agriculture System with IoT & ML  
 Designed a hydroponic automation system with pH, DHT11, LDR, and soil moisture sensors integrated via ESP32, Firebase, and ThingSpeak.  
 - Built an **LSTM model** to predict irrigation needs from time-series data  
 - Achieved high prediction accuracy and optimized water usage
 
-### 🏋️ AI Fitness Trainer  
+### AI Fitness Trainer  
 An AI-powered system that recognizes 20+ exercises, counts reps, and provides real-time feedback.  
 - Utilizes OpenPose and pose estimation for accurate classification  
 - Live video feed with computer vision-based feedback system
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
@@ -63,7 +63,7 @@ An AI-powered system that recognizes 20+ exercises, counts reps, and provides re
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 - **LinkedIn**: [linkedin.com/in/yashgolani28](https://linkedin.com/in/yashgolani28)  
 - **GitHub**: [github.com/yashgolani28](https://github.com/yashgolani28)  
@@ -71,7 +71,7 @@ An AI-powered system that recognizes 20+ exercises, counts reps, and provides re
 
 ---
 
-## 🖥️ GitHub Stats
+## GitHub Stats
 
 ![Yash's GitHub Stats](https://github-readme-stats.vercel.app/api?username=yashgolani28&theme=dark&hide_border=false)  
 ![Yash's Streak](https://streak-stats.demolab.com/?user=yashgolani28&theme=dark&hide_border=false)  
@@ -79,19 +79,19 @@ An AI-powered system that recognizes 20+ exercises, counts reps, and provides re
 
 ---
 
-## 🏆 GitHub Trophies
+## GitHub Trophies
 
 ![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=yashgolani28&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ---
 
-## ✍️ Random Developer Quote
+## Random Developer Quote
 
 ![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
 
-## 🔝 Top Contributed Repos
+## Top Contributed Repos
 
 ![Top Repos](https://github-contributor-stats.vercel.app/api?username=yashgolani28&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
